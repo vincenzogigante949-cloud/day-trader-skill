@@ -1,11 +1,11 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-28T22:18:46Z",
+  "created_at": "2026-12-29T12:05:40Z",
   "mode": "daily",
   "as_of": "2026-12-28 close",
-  "universe": 5895,
-  "scanned": 1122,
-  "failed": 0,
+  "universe": 5894,
+  "scanned": 1121,
+  "failed": 5,
   "source": "yahoo",
   "filters": {
     "min_price": 5.0,
@@ -906,7 +906,7 @@
       ],
       "price": 43.02,
       "close_date": "2026-12-28",
-      "rsi": 53.5,
+      "rsi": 53.6,
       "volume": 2467955
     },
     {

@@ -1,9 +1,9 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-30T22:19:30Z",
+  "created_at": "2026-12-31T12:02:16Z",
   "mode": "daily",
   "as_of": "2026-12-30 close",
-  "universe": 5894,
+  "universe": 5893,
   "scanned": 1184,
   "failed": 2,
   "source": "yahoo",
@@ -781,7 +781,7 @@
       "setups": [
         "bull_flag"
       ],
-      "price": 67.0,
+      "price": 67.01,
       "close_date": "2026-12-30",
       "rsi": 46.9,
       "volume": 1426117
@@ -1051,7 +1051,7 @@
       "setups": [
         "breakout_20d"
       ],
-      "price": 46.06,
+      "price": 46.07,
       "close_date": "2026-12-30",
       "rsi": 62.9,
       "volume": 1069452
@@ -1313,7 +1313,7 @@
       ],
       "price": 17.38,
       "close_date": "2026-12-30",
-      "rsi": 18.8,
+      "rsi": 18.9,
       "volume": 1400255
     },
     {

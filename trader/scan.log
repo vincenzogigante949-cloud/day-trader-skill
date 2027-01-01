@@ -1,5 +1,5 @@
-Thu Dec 31 22:16:53 UTC 2026
-Daily scan, Thu 2026-12-31 17:16 ET, closes through 2026-12-31 (Yahoo spark, daily closes only).
+Fri Jan  1 12:00:28 UTC 2027
+Daily scan, Fri 2027-01-01 07:00 ET, closes through 2026-12-31 (Yahoo spark, daily closes only).
 Fetched 5,892 of 5,894 charts (2 failed or had no data). 1,224 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 1,222 scanned.
 160 charts matched a setup: 32 20-day closing-high breakout, 41 bull flag, 44 reclaimed the 20-day average, 49 oversold (RSI under 30), 13 oversold bounce.
 Most traded first (price x volume):
@@ -27,7 +27,7 @@ Most traded first (price x volume):
   ACN       $234.04  RSI  51.8  reclaimed the 20-day average
   DASH      $173.28  RSI  50.7  reclaimed the 20-day average
   MPC       $379.12  RSI  56.2  20-day closing-high breakout
-  FLEX       $85.97  RSI  56.9  bull flag
+  FLEX       $85.97  RSI  57.0  bull flag
   WNW         $5.25  RSI  78.3  20-day closing-high breakout, reclaimed the 20-day average
   RIVN       $12.71  RSI  52.7  bull flag
   SCCO      $145.92  RSI  49.2  reclaimed the 20-day average
